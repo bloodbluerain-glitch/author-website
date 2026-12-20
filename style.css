@@ -254,7 +254,17 @@ html.js-enabled .work-card.show.from-right .cover-placeholder {
   animation: cover-from-right 0.7s ease-out both;
 }
 
+/* ==============================
+   TAG
+============================== */
 
+.work-tags {
+    font-size: 8pt;
+    color: #888;
+    margin-top: 5px;
+    margin-bottom: 0;
+    letter-spacing: 0.5px;
+}
 
 /* ==============================
    頁尾
