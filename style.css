@@ -256,36 +256,6 @@ html.js-enabled .work-card.show.from-right .cover-placeholder {
 
 
 
-
-/* ==============================
-   Tag用
-============================== */
-
-/* 讓封面與 Tag 垂直排列 */
-.cover-column {
-  display: flex;
-  flex-direction: column;
-  gap: 8px; /* 圖片和 Tag 框之間的距離 */
-  flex-shrink: 0;
-}
-
-/* Tag 小框樣式 */
-.work-tags {
-  font-size: 0.85rem;      /* 小字體 */
-  color: #4a5568;          /* 沉穩的深灰字色，跟原本色調搭 */
-  border: 1px solid #cbd5e0; /* 淡淡的細邊框 */
-  border-radius: 6px;      /* 圓角 */
-  padding: 6px 10px;       /* 框內留白 */
-  line-height: 1.4;
-  text-align: left;
-  box-sizing: border-box;
-  width: 100%;             /* 寬度與上方封面齊寬 */
-}
-
-
-
-
-
 /* ==============================
    頁尾
 ============================== */
